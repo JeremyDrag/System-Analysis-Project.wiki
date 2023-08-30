@@ -16,8 +16,10 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Enter them here based on your notes
-2. From Monday's class
+1. Apply to the school
+2. Schedule a tour with the school
+3. Get information
+4. Contact the school
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
