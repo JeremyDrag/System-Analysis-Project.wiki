@@ -18,14 +18,13 @@ Below is a draft sketch of the UI (wireframe mockup):
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
 1. Apply to the school
 2. Schedule a tour with the school
-3. Get information
+3. get to myMillikin
 4. Contact the school
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
-## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+One of the main issues when converting the website into a mobile-friendly website was making sure that the user was able to get tot all the hot links that they needed. To handle this it can be seen in the wiframe that the menu would be moved to the side of the screen and would slide on and off screen based on the user pressing the box with three lines. This made it so the website was more compact and still easy to use. Another issue was finding a good place to put the Contact Us section. To fix this we also added that to the side menu contained within the box with the three lines.
+
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
@@ -33,10 +32,10 @@ If the conversion is shown in the wireframe, make sure to reference it (_in the 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+1. Removed apply buttons and instead added one big one that will follow the user throughout the page
+   * The amount of apply buttons is overkill for a page that will be used on a phone.
+2. Removed some pictures
+    * This was in order to keep the page more simplified and less clustered.
 
 No other items were removed from the initial mockup.
 
