@@ -42,3 +42,11 @@ No other items were removed from the initial mockup.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
+
+#Class Diagram
+<!-- put image here -->
+
+
+<!-- questions -->
+## Why it was built the way it is
+The class diagram that can be seen in the image above is supposed to be the most basic version of the school. To have a school a few things are needed. One of those things is person class. This class is filled with all of the basic data that a person at a school is going to have. In the table, there is an ID because all people on campus have those as identifying numbers. Each person also has a first, middle (would be optional), and last name field for identification. Another thing that each person would have is an email that would be provided by the school. Each person would also have a date of birth for informational and financial reasons. Finally, each person is going to have a race and gender and these two fields would most likely just be used for demographic and statistical reasons.
