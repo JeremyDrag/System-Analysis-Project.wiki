@@ -49,4 +49,19 @@ No other items were removed from the initial mockup.
 
 <!-- questions -->
 ## Why it was built the way it is
+
+### Person table
 The class diagram that can be seen in the image above is supposed to be the most basic version of the school. To have a school a few things are needed. One of those things is person class. This class is filled with all of the basic data that a person at a school is going to have. In the table, there is an ID because all people on campus have those as identifying numbers. Each person also has a first, middle (would be optional), and last name field for identification. Another thing that each person would have is an email that would be provided by the school. Each person would also have a date of birth for informational and financial reasons. Finally, each person is going to have a race and gender and these two fields would most likely just be used for demographic and statistical reasons.
+
+### Student table
+The next table that I want to look at is the student table. This table is connected to the person table because a student is a person. Since it pulls most of its attributes from the person table only a few are needed. One of those fields is a year table to explain what year in school the student is in. Another is the GPA of the student and the last one is the major of the student.
+
+### Grades/Classes table
+The next table that I will be talking about is the Grades/Classes table. This table is meant to be connected to the student table beacuse a student has classes and grades. The table itself is going to be full of all of the different classes that the student has taken along with the grades that accompany the class. The first field in this table is the CRN field which is meant to be the main identifier for the class. The next field is the class_code. This is meant to be the code that also goes with the class. For example, the code for this class would be "IS321". After that, there is simply just the class name for the last identifier so the student has some idea of what the class is about. Finally, there are two attributes that deal with grades, the reason for this is because students grades get evaluated twice per semester. One of those times is at midterms and the other is at finals. This is why the next two fields are called Midterm_Grade and Final_Grade.
+
+### Professor table
+The professor table is another table that is derived from the person table because a professor is a person. Within this table, a couple of extra things were needed. This table has a Salary field that shows how much the professor is paid. It also has the location of the professor's office by using both the Building and Office_Num fields. Finally, in this table there is a Phones field that would have the phone number of the professor in it.
+
+### Department
+The last table that is in the class diagram is the Department table. This table is connected to the professor table because a professor has one too many departments that they belong too. Within this table there is just some basic information like the name of the deparment. The buidling that the department is in. However, the reason why the professor and department tables both have a building is because it is possilbe that a professors office may reside in a different building than their department. The last field that is in this table is a Adrress field that is meant to be a mailing address for that department.
+ 
