@@ -22,6 +22,7 @@ A review of the existing website with feedback from the student body, provided t
 4. Contact the school
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
+## Difficulties with converting website
 
 One of the main issues when converting the website into a mobile-friendly website was making sure that the user was able to get tot all the hot links that they needed. To handle this it can be seen in the wiframe that the menu would be moved to the side of the screen and would slide on and off screen based on the user pressing the box with three lines. This made it so the website was more compact and still easy to use. Another issue was finding a good place to put the Contact Us section. To fix this we also added that to the side menu contained within the box with the three lines.
 
