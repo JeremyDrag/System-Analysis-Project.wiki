@@ -43,7 +43,7 @@ No other items were removed from the initial mockup.
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
 
-#Class Diagram
+# Class Diagram
 <!-- put image here -->
 
 
