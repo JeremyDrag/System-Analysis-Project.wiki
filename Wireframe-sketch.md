@@ -46,7 +46,7 @@ No other items were removed from the initial mockup.
 
 # Class Diagram
 <!-- put image here -->
-
+![Class diagram](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Class_diagram.png)
 
 <!-- questions -->
 ## Why it was built the way it is
