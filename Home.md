@@ -1,4 +1,4 @@
-#Project Group 3 webpage
+# Project Group 3 webpage
 ***
 Welcome to the System-Analysis-Project wiki!
 by Jeremy Drag and Madelyn Boaz
