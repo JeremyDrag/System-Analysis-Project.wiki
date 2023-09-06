@@ -10,7 +10,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Mobile app design](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Mobile_App.jpg)
+![Mobile app design](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Mobile_App2.jpg)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
