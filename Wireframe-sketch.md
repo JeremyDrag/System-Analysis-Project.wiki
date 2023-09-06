@@ -16,10 +16,12 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Apply to the school
-2. Schedule a tour with the school
-3. get to myMillikin
-4. Contact the school
+1. Open the hamburger menu that contains all links for admission, visit, academics, campus life, new and events, and contact us.
+2. Open dropdown menu for visit section.
+3. Get to campus maps by clicking on link within menu.
+4. View campus map
+5. Get to parking map by clicking on button for it.
+6. View parking map.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Difficulties with converting website
