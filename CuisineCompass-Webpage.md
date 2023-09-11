@@ -1,5 +1,5 @@
 # Welcome to the Wireframe design for our application!
-![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Cuisine%20Compass.png)
+![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/CuisineCompass.png)
 
 Essential Functions
 1. Sign in page (User Input)
