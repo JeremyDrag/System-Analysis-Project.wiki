@@ -2,7 +2,7 @@
 ![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Cuisine%20Compass.png)
 
 Essential Functions
-1.
+1. Sign in page
 2. 
 
 Items Removed in Conversion
