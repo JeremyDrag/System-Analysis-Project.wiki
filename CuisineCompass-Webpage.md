@@ -8,8 +8,9 @@ Essential Functions
 4. Search Bar (User Input)
 5. Customize Profile/Specifications (User Input)
 6. Add/Edit Restrictions (User Input)
-7. Restaurant Info/Menu (Outputs Info( ) and Outputs a list of menu items)
-8. View Specific Menu Items (Outputs a list of nutritional facts)
+7. Restaurant Info (Outputs prompts users can select (Contact, Directions, Menu)
+8. Menu (Shows a full list of menu items when selected by user)
+8. Select/View Specific Menu Items (User Input for selection of menu item- Outputs a list of nutritional facts on each item)
 
 Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
