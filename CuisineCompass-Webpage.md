@@ -3,7 +3,7 @@
 
 Essential Functions
 1. Sign in page (User Input (Email/Password))
-2. Sign up page (User Input)
+2. Sign up page (User Input (Name, Email, Phone Number, Password/Confirm Password)
 3. View Recommended/Nearby (Ouputs list of restaurants)
 4. Search Bar (User Input)
 5. Customize Profile/Specifications (User Input)
