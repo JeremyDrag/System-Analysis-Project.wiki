@@ -2,8 +2,8 @@
 ![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Cuisine%20Compass.png)
 
 Essential Functions
-1. Enter them here based on your notes
-2. From Monday's class
+1.
+2. 
 
 Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
