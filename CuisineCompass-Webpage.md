@@ -1,7 +1,7 @@
 # Welcome to the Wireframe design for our application!
 ![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/CuisineCompass.png)
 
-Essential Functions
+## Essential Functions
 1. Allow user to sign in  (User Input (Email/Password))
 2. Allow user to sign up page (User Input (Name, Email, Phone Number, Password/Confirm Password)
 3. View Recommended/Nearby (Ouputs list of restaurants)
@@ -12,7 +12,9 @@ Essential Functions
 8. View the menu from any restuarant (Shows a full list of menu items when selected by user)
 8. Select/View Specific Menu Items (User Input for selection of menu item- Outputs a list of nutritional facts on each item)
 
-Items Removed in Conversion
+## Difficulties with creating the application
+
+## Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
     * Due to the small screen size we change what would usually be a full display of the  nutritional information of  the menu item (web version) into a drop down dialogue box that would only display if the user selects said item (app version).
 2. the other thing
