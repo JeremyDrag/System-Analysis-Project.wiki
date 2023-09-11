@@ -4,12 +4,12 @@
 Essential Functions
 1. Sign in page (User Input)
 2. Sign up page (User Input)
-3. View Recommended/Nearby
-4. Search Bar
-5. Customize Profile/Specifications
-6. Add/Edit Restrictions
-7. Restaurant Info/Menu 
-8. View Specific Menu Items
+3. View Recommended/Nearby (Ouputs list of restaurants)
+4. Search Bar (User Input)
+5. Customize Profile/Specifications (User Input)
+6. Add/Edit Restrictions (User Input)
+7. Restaurant Info/Menu (Outputs Info( ) and Outputs a list of menu items)
+8. View Specific Menu Items (Outputs a list of nutritional facts)
 
 Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
