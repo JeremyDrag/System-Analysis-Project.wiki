@@ -7,7 +7,9 @@ Essential Functions
 3. View Recommended/Nearby
 4. Search Bar
 5. Customize Profile/Specifications
-6. Restaurant Info/Menu 
+6. Add/Edit Restrictions
+7. Restaurant Info/Menu 
+8.
 
 Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
