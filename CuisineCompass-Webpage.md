@@ -2,7 +2,7 @@
 ![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/CuisineCompass.png)
 
 Essential Functions
-1. Sign in page (User Input)
+1. Sign in page (User Input (Email/Password))
 2. Sign up page (User Input)
 3. View Recommended/Nearby (Ouputs list of restaurants)
 4. Search Bar (User Input)
