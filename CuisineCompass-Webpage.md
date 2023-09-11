@@ -13,7 +13,7 @@
 8. Select/View Specific Menu Items (User Input for selection of menu item- Outputs a list of nutritional facts on each item)
 
 ## Difficulties with creating the application
-One of the main difficulties that we experienced when creating the application was making sure that everything fit where it needed too. Since a phone screen is such a small and compact screen it made it difficult to make sure that everything fit. For example, on the home and search screen the name, rating, cost, and distance all needed to be made smaller and also needed to be reorganized in order to make everything fit in the list boxes
+One of the main difficulties that we experienced when creating the application was making sure that everything fit where it needed to. Since a phone screen is such a small and compact screen it made it difficult to make sure that everything fit. For example, on the home and search screen the name, rating, cost, and distance all needed to be made smaller and also needed to be reorganized in order to make everything fit in the list boxes
 ## Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu.
     * Due to the small screen size we changed what would usually be a full display of the nutritional information of the menu item (web version) into a drop-down dialogue box that would only display if the user selects said item (app version).
