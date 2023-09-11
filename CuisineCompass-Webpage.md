@@ -3,7 +3,8 @@
 
 Essential Functions
 1. Sign in page
-2. 
+2. Sign up page
+3. 
 
 Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
