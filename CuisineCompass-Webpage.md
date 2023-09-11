@@ -2,8 +2,8 @@
 ![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/Cuisine%20Compass.png)
 
 Essential Functions
-1. Sign in page
-2. Sign up page
+1. Sign in page (User Input)
+2. Sign up page (User Input)
 3. View Recommended/Nearby
 4. Search Bar
 5. Customize Profile/Specifications
