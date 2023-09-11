@@ -8,7 +8,7 @@ Essential Functions
 4. Search Bar (User Input)
 5. Customize Profile/Specifications (User Input)
 6. Add/Edit Restrictions (User Input)
-7. Restaurant Info (Outputs prompts users can select (Contact, Directions, Menu)
+7. Restaurant Info (Outputs prompts users can select (Contact, Directions, Menu) alongside list of other general info)
 8. Menu (Shows a full list of menu items when selected by user)
 8. Select/View Specific Menu Items (User Input for selection of menu item- Outputs a list of nutritional facts on each item)
 
