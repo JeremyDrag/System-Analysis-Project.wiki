@@ -15,7 +15,7 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
-A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
+A review of the existing website with feedback from the student body, provided the following 6 essential functions of the homepage.
 1. Open the hamburger menu that contains all links for admission, visit, academics, campus life, new and events, and contact us.
 2. Open dropdown menu for visit section.
 3. Get to campus maps by clicking on link within menu.
