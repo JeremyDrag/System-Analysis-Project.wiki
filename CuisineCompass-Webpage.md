@@ -17,7 +17,7 @@
 ## Items Removed in Conversion
 1. Full Information on menu items will now be viewed on a dropdown menu
     * Due to the small screen size we change what would usually be a full display of the  nutritional information of  the menu item (web version) into a drop down dialogue box that would only display if the user selects said item (app version).
-2. the other thing
+2. Web Version had website name on each page, App version only displays name on login screen
     * a reason here
 
 No other items were removed from the initial mockup.
