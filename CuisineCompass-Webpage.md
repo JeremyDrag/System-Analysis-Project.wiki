@@ -1,5 +1,5 @@
 # Welcome to the Wireframe design for our application!
-![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/CuisineCompass.png)
+![Wireframe Sketch](https://github.com/JeremyDrag/System-Analysis-Project/blob/main/diagrams/CuisineCompassV1.png)
 
 ## Essential Functions
 1. Allow user to sign in  (User Input (Email/Password))
