@@ -8,6 +8,6 @@ Buisness analysts play an important role in making sure projects run as smoothy 
 
 Why your group feels there was a different focus and different stages in each article?<br>
 One of the main reasons why we believe that there was different steps and focuses in each article is because of the fact that depending on the company the steps that are followed most likely are going to be different. Every company is different because of the fact that they are all run by people who have different ways of carrying things out meaning that one 8 step program for a business analyst to follow is not going to work. Instead that 8 step programs needs to be able to adapt and change depending one the working styles of the employees within a specific company. We also found it interesting that the business analysts job ends at implementation in one article while in the other it ended at the development phase.<br>
-<br>
+        <br>
 What is a Business Analysts duties once software development begins?<br>
 The main thing that Business Analysts are to make sure that all requirements are being met in the product that is being created. They are also in charge of making sure that that requirement documentation is being repackaged if need be. Overall they are their to make sure that the development process goes as smoothly as possible whether that be adjusting the requirements  for the project or answering question when it comes to the design of the project.
