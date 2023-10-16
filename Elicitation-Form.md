@@ -1,7 +1,7 @@
 ![image](https://github.com/JeremyDrag/System-Analysis-Project/assets/143458095/06d95972-500f-464d-9fb3-6391f6707d3b)
 ![image](https://github.com/JeremyDrag/System-Analysis-Project/assets/143458095/1b8673c3-8051-4d44-a6da-8b815d1bf26e)
 ![image](https://github.com/JeremyDrag/System-Analysis-Project/assets/143458095/2cc271d4-047f-4e0d-9ac3-6fd3325e8b7d)
-![image](https://github.com/JeremyDrag/System-Analysis-Project/assets/143458095/c4827501-dee2-4566-9991-04939fbc7e4a)
+![image](https://github.com/JeremyDrag/System-Analysis-Project/assets/143458095/9db1220a-7712-4e8d-933c-d27a9f147618)
 
 The questions are trying to find out how people feel about the app as well as what is most essential to the app's functions. The questions will also provide feedback on improvements that should be made to the system. We can evaluate satisfaction based on these questions, and then use the suggestions for improvement if satisfaction is low. 
 
